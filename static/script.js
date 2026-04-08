@@ -18,3 +18,8 @@ function flickerFlame() {
 }
 
 flickerFlame();
+
+function openProject(link) {
+  window.open(link, "_blank");
+}
+

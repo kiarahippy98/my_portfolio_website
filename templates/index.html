@@ -2,7 +2,6 @@
 <html lang="en">
 <head>
     <meta charset="UTF-8">
-    <title>KiaraHippy's Portfolio</title>
 
     <!-- Flask CSS -->
     <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
@@ -11,36 +10,48 @@
 <body>
 
     <!-- Header -->
-    <header>
+<header>
         <link href="https://fonts.googleapis.com/css2?family=MedievalSharp&display=swap" rel="stylesheet">
+       <script src="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/js/all.min.js"></script>
 <div class="scene">
     <div class="dragon">
         <div class="flame"></div>
     </div>
 </div>
         <header>
-    <h1>Welcome to my magical swamp</h1>
+    <h1>Welcome to Kiarahippy's Magical Portfolio</h1>
 </header>
-       <p>You can find all my magical potions I created below 💫</p>
-        <p>Aspiring Web Developer + App Developer | Python, Ruby on Rails & JavaScript</p>
+        <p>Who am I?</p>
+        <p>An Aspiring Full-Stack Developer | Python, Ruby on Rails , JavaScript, HTML,CSS</p>
+       <p>Each treasure chest contains a project inside, click below 👇</p>
     </header>
 
     <!-- Fantasy Scene -->
    
-        <div class="dragon">
+    <div class="dragon">
             <div class="flame"></div>
         </div>
     </div>
 
-    <!-- Projects Section -->
-    <section id="projects">
-        <h2>My Projects</h2>
-        <ul>
-            <li>Portfolio Website - Python/Flask + HTML/CSS/JS</li>
-            <li>Voyage App - Ruby on Rails + JavaScript + HTML/CSS</li>
-            <li>The Great Escape - Ruby on Rails + JavaScript + HTML/CSS</li>
-        </ul>
-    </section>
+   <section id="projects">
+     <div class="treasure-container">
+        <div class="chest" onclick="openProject('https://github.com/kiarahippy98/project1')">
+            <img src="{{ url_for('static', filename='images/treasurebrown.png') }}" alt="Treasure Chest 1">
+            <p>Project 1</p>
+        </div>
+
+        <div class="chest" onclick="openProject('https://github.com/kiarahippy98/project2')">
+            <img src="{{ url_for('static', filename='images/treasurepurple.png') }}" alt="Treasure Chest 2">
+            <p>Project 2</p>
+        </div>
+
+        <div class="chest" onclick="openProject('https://github.com/kiarahippy98/project3')">
+            <img src="{{ url_for('static', filename='images/treasurered.png') }}" alt="Treasure Chest 3">
+            <p>Project 3</p>
+        </div>
+    </div>
+</section>
+
 
     <!-- Flask JS -->
     <script src="{{ url_for('static', filename='script.js') }}"></script>
