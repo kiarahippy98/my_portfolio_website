@@ -6,7 +6,12 @@ h1,h3 {
     font-family: 'MedievalSharp', cursive;
     color: #f4e3b2; /* optional medieval parchment color */
     text-shadow: 2px 2px 4px #000; /* gives old-world glow */
-    justify-content: right-bottom;
+    text-align: left;
+}
+
+p {
+  text-align: left;
+
 }
 
 
@@ -36,7 +41,7 @@ body, html {
 .dragon {
     position: absolute;
     width: 150px;
-    height: 80px;
+    height: 100px;
     top: 150px;
     left: -200px; /* start offscreen */
     background: url("/static/images/dragon.png") no-repeat center;
@@ -92,8 +97,8 @@ body, html {
   flex-wrap: wrap;
 
   .chest {
-    padding: 20px;
-    border-radius: 20px;
+    padding: 50px;
+    border-radius: 50px;
     text-align: center;
     cursor: pointer;
     width: 100px;
@@ -110,7 +115,7 @@ body, html {
     }
 
     img {
-      width: 80px;
+      width: 100px;
       height: auto;
       margin-bottom: 10px;
       transition: transform 0.3s ease;
@@ -124,7 +129,9 @@ body, html {
       color: #fff;
       font-size: 14px;
       margin-top: 5px;
-      font-weight: 500;
+      margin-bottom: 40px;
+      font-weight: 500px;
+
     }
 
 
@@ -136,8 +143,6 @@ body, html {
       box-shadow: 0 0 15px #800080;
     }
 
-    &:nth-child(3):hover {
-      box-shadow: 0 0 15px #b22222;
     }
   }
 }
